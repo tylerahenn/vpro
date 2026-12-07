@@ -8,7 +8,7 @@ const path = "/locations/dupree-park";
 
 export const metadata = upholsteryLocationMetadata(
   "Upholstery Near Dupree Park",
-  "Furniture upholstery near Dupree Park in Woodstock, serving Colony Woods and Neese Road. Chair recovery, cushions, and leather repair. Get a free quote.",
+  "V-Pro reupholsters sofas and dining chairs near Dupree Park in Woodstock, GA. We serve Colony Woods and Springfield with furniture, cushion, and leather repair.",
   path,
 );
 
@@ -16,89 +16,83 @@ export default function DupreeParkPage() {
   return (
     <UpholsteryLocationPage
       path={path}
-      areasServed={["Woodstock, GA", "Colony Woods, Woodstock, GA", "Neese Road, Woodstock, GA"]}
+      areasServed={["Colony Woods, Woodstock, GA", "Springfield, Woodstock, GA", "Neese Road, Woodstock, GA"]}
       landmark="Dupree Park"
       city="Woodstock"
       h1="Upholstery Near Dupree Park in Woodstock, GA"
-      intro="V-Pro Vinyl and Leather Repair provides upholstery near Dupree Park in Woodstock, GA. We serve homes and businesses along Neese Road and Arnold Mill Road, including Colony Woods near Independence Way, with furniture reupholstery, cushion work, and leather restoration."
+      intro="V-Pro Vinyl and Leather Repair provides furniture upholstery near Dupree Park in Woodstock, GA. We serve homes and businesses along Neese Road, around Independence Way in Colony Woods, and along Springfield Drive."
       services={[
-        { name: "Upholstery Services", href: "/upholstery", description: "Recover furniture and replace worn padding." },
-        { name: "Leather Furniture Restoration", href: "/leather-repair/leather-furniture-restoration", description: "Restore suitable worn leather before replacing an entire covering." },
-        { name: "Furniture Regluing", href: "/furniture-repair/furniture-regluing", description: "Repair loose furniture joints and frames." },
+        { name: "Custom Upholstery", href: "/upholstery", description: "New coverings and padding for furniture and seating." },
+        { name: "Leather Furniture Restoration", href: "/leather-repair/leather-furniture-restoration", description: "Repair worn areas on leather furniture." },
+        { name: "Furniture Regluing", href: "/furniture-repair/furniture-regluing", description: "Tighten loose chair joints and frames." },
       ]}
-      directionsDescription="Visit our Woodstock shop at 298 N Briar Ridge by arrangement. We also travel to customers around Dupree Park and Colony Woods for suitable mobile service."
+      directionsDescription="Our shop is at 298 N Briar Ridge, Woodstock, GA 30189. Call to arrange a shop visit. We also travel to customers for suitable repairs."
       directions={[
-        "From Dupree Park at 513 Neese Road, follow the park access road to Neese Road and turn right.",
-        "At Arnold Mill Road, turn left toward downtown Woodstock. Continue straight as Arnold Mill Road becomes Towne Lake Parkway.",
-        "At the roundabout, take the second exit to remain on Towne Lake Parkway. Continue west; the road becomes Eagle Drive.",
-        "At Bells Ferry Road, turn right and continue to Black Oak Trail.",
-        "Turn left onto Black Oak Trail, then left onto North Briar Ridge. Continue to 298 N Briar Ridge, Woodstock.",
+        "From Dupree Park at 513 Neese Road, take the park access road to Neese Road and turn right.",
+        "Turn left onto Arnold Mill Road. Continue through downtown as it becomes Towne Lake Parkway.",
+        "Take the second exit at the roundabout to stay on Towne Lake Parkway. Continue as the road becomes Eagle Drive.",
+        "Turn right onto Bells Ferry Road, then left onto Black Oak Trail.",
+        "Turn left onto North Briar Ridge and continue to 298 N Briar Ridge.",
       ]}
-      directionsUrl={vproDrivingDirections("Dupree Park, 513 Neese Road, Woodstock, GA 30188")}
+      directionsUrl={vproDrivingDirections("34.10476,-84.49293")}
       nearbyLocations={[
         { name: "Little River Falls", href: "/locations/little-river-falls" },
         { name: "Carmel Elementary School", href: "/locations/carmel-elementary-school" },
         { name: "Woofstock Park", href: "/locations/woofstock-park" },
       ]}
       faqs={[
-        { question: "Do you provide upholstery in Colony Woods?", answer: "Yes. We serve Colony Woods, including the Independence Way area, as well as homes and businesses along Neese Road and Arnold Mill Road near Dupree Park in Woodstock." },
-        { question: "Should I repair leather or reupholster the furniture?", answer: "That depends on the material and how much of it is damaged. We repair suitable localized leather damage and reupholster pieces that need replacement coverings. We check the frame and cushions before recommending either option." },
-        { question: "Can you fix a loose chair before recovering it?", answer: "Yes. We offer furniture regluing and chair repair as well as upholstery. We assess the joints and frame so the repair can be included in the work before the new covering is fitted." },
+        {
+          question: "Do you serve Colony Woods and Springfield?",
+          answer: "Yes. We serve both Woodstock neighborhoods, including Independence Way and Springfield Drive. We can travel to you for suitable repairs or arrange a visit to our Woodstock shop.",
+        },
+        {
+          question: "Can you recover a dining set if the seats feel flat?",
+          answer: "Yes. We can replace worn padding when we recover the seats. If a chair also wobbles, we can check the joints and include frame repair in the quote.",
+        },
+        {
+          question: "Can you save the leather on my sofa?",
+          answer: "We can often repair a scratch, small tear, or worn patch if the leather around it is sound. If the covering is worn across several panels, we can quote reupholstery.",
+        },
       ]}
-      ctaTitle="Get a Quote for Upholstery Near Dupree Park"
-      ctaDescription="Tell us about your sofa, chair, or other furniture. Call (770) 592-4689 or request a free quote through our contact form."
+      ctaTitle="Request an Upholstery Quote"
+      ctaDescription="Tell us what you want repaired or recovered. Call (770) 592-4689 or request a free quote online."
     >
-      <h2>Furniture Repair and Upholstery in Colony Woods</h2>
+      <h2>Furniture Reupholstery in Colony Woods and Springfield</h2>
       <p>
-        We serve the neighborhoods around Dupree Park at 513 Neese Road from our
-        Woodstock shop. Whether you want a favorite chair recovered or a sofa made
-        comfortable again, our <Link href="/upholstery">furniture upholstery services</Link>
-        {" "}bring the covering, padding, and frame into the same repair plan. We explain
-        what can be kept and what needs replacement before work begins.
+        We recover dining chairs, sofas, accent chairs, and ottomans. If a piece
+        still fits your room and feels comfortable, new upholstery lets you
+        keep it and change the look. Our <Link href="/upholstery">upholstery shop</Link> can
+        also replace worn padding and repair loose joints while the piece is
+        apart.
       </p>
 
-      <h2>Keep the Furniture That Works for Your Home</h2>
-      <h3>Reupholster Chairs, Sofas, and Ottomans</h3>
+      <h2>Dining Chairs, Sofas, and Leather Seating</h2>
+      <h3>Recover a Dining Set</h3>
       <p>
-        We replace worn upholstery on living room chairs, sofas, ottomans, and other
-        upholstered furnishings. You can choose a new texture or color without
-        changing the size of a piece that already fits your room. We also recover
-        <Link href="/upholstery/dining-chair-upholstery"> dining chair seats</Link>
-        {" "}and replace compressed padding when the seat needs more support.
+        With <Link href="/upholstery/dining-chair-upholstery">dining chair reupholstery</Link>,
+        we can give the whole set a consistent look and replace foam on seats
+        that have flattened. Ask about fabrics suited to everyday spills and
+        wipe-downs. We also offer{" "}
+        <Link href="/furniture-repair/furniture-regluing">regluing for loose chair joints</Link>{" "}
+        before fitting the new seats.
       </p>
-      <h3>Restore Leather With Localized Wear</h3>
+      <h3>Repair a Worn Spot or Recover the Whole Piece</h3>
       <p>
-        A scratch, tear, or faded panel does not always require complete reupholstery.
-        Our <Link href="/leather-repair/leather-furniture-restoration">leather furniture
-        restoration</Link> includes work on suitable damaged surfaces and finishes.
-        We check the leather type and condition first. A failing covering and a
-        small surface scuff need different treatments, and we explain the options
-        for the actual piece in front of us.
-      </p>
-      <h3>Repair the Frame Beneath the Fabric</h3>
-      <p>
-        We repair loose joints, wobbly chairs, and other furniture frame problems.
-        <Link href="/furniture-repair/furniture-regluing"> Furniture regluing</Link>
-        {" "}can be combined with upholstery when a chair needs structural work as well
-        as a new seat. We also assess cushioning and support so a fresh covering
-        does not hide an unresolved comfort problem.
+        If you want to keep the original leather, we check whether the wear is
+        limited to a spot such as an armrest or seat edge. Our{" "}
+        <Link href="/leather-repair/leather-furniture-restoration">leather restoration work</Link>{" "}
+        can address suitable scratches, tears, and finish wear. For a sofa with
+        damage across several panels, we can discuss new upholstery, including
+        keeping the original shape and changing the color or texture.
       </p>
 
-      <h2>Decide Between Repair and Reupholstery</h2>
+      <h2>Furniture Checks Before Reupholstery</h2>
       <p>
-        We start with the condition of the furniture, then consider how you want to
-        use it. If you like the covering and only one area is damaged, repair may
-        be suitable. If the fabric is worn throughout or you want a different look,
-        reupholstery gives you a broader change. The frame, cushion support, and
-        material availability all affect that choice; replacement is not always
-        the right answer for every piece.
-      </p>
-      <p>
-        Call us or send a message to describe the item and the changes you want.
-        Photos help with the initial assessment. We discuss materials, any frame
-        repairs, and whether the job needs shop work or can be serviced on site.
-        Browse our <Link href="/locations">Woodstock and nearby service areas</Link>
-        {" "}for additional coverage.
+        We look at the covering, cushion support, and frame before quoting.
+        That helps us explain which parts we can keep and which need work.
+        A photo of the piece and the worn area is enough to start the
+        conversation. We also serve{" "}
+        <Link href="/locations">other Woodstock neighborhoods and nearby communities</Link>.
       </p>
     </UpholsteryLocationPage>
   );

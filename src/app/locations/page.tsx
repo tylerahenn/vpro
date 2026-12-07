@@ -17,7 +17,7 @@ const locationPages = [
   {
     name: "Dupree Park",
     href: "/locations/dupree-park",
-    desc: "Furniture reupholstery, leather restoration, and frame repair for Colony Woods and the Neese Road area in Woodstock.",
+    desc: "Sofa and dining chair reupholstery, leather repair, and cushion work for Colony Woods, Springfield, and Neese Road in Woodstock.",
   },
   {
     name: "Little River Falls",
@@ -27,7 +27,7 @@ const locationPages = [
   {
     name: "Chestnut Hill, Acworth",
     href: "/locations/chestnut-hill",
-    desc: "Home furniture, restaurant seating, and marine upholstery for Chestnut Hill and the Bells Ferry Road corridor in Acworth.",
+    desc: "Furniture, restaurant booth, and boat-seat upholstery for Chestnut Hill and businesses near Bells Ferry Road and Highway 92 in Acworth.",
   },
   {
     name: "Town Center at Cobb",
@@ -42,7 +42,7 @@ const locationPages = [
   {
     name: "Noonday Park, Kennesaw",
     href: "/locations/noonday-creek-park",
-    desc: "Furniture upholstery, vinyl seating, and leather repair near Noonday Park, serving Shiloh Hills, Arden Lake, and Glenlake in Kennesaw.",
+    desc: "Furniture reupholstery, recliner cushion work, and vinyl seating for Lake Latimer and the Noonday Park and Shallowford Road area.",
   },
   {
     name: "Baker Elementary School",
@@ -58,6 +58,16 @@ const locationPages = [
     name: "Holly Springs Town Center",
     href: "/locations/holly-springs-town-center",
     desc: "Leather repair near Holly Springs Town Center, Bradshaw Farm, and the Lake Allatoona corridor.",
+  },
+  {
+    name: "BridgeMill and Blankets Creek",
+    href: "/locations/bridgemill",
+    desc: "Furniture, dining chair, and boat upholstery for BridgeMill and the Sixes Road area in Canton.",
+  },
+  {
+    name: "Sutallee and Knox Bridge Highway",
+    href: "/locations/sutallee",
+    desc: "Furniture and boat-seat upholstery and mobile leather repair in the Sutallee area of Cherokee County near White.",
   },
   {
     name: "Kennesaw Mountain",

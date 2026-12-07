@@ -7,8 +7,8 @@ import UpholsteryLocationPage, {
 const path = "/locations/noonday-creek-park";
 
 export const metadata = upholsteryLocationMetadata(
-  "Upholstery Near Noonday Park",
-  "Upholstery near Noonday Park in Kennesaw for homes and businesses around Shiloh Hills, Arden Lake, and Glenlake. Furniture and vinyl seating. Get a quote.",
+  "Noonday Park Upholstery in Kennesaw",
+  "V-Pro recovers furniture and vinyl seating near Noonday Park in Kennesaw, GA. We serve Lake Latimer and the Shallowford Road area. Request a free quote.",
   path,
 );
 
@@ -16,22 +16,28 @@ export default function NoondayCreekParkPage() {
   return (
     <UpholsteryLocationPage
       path={path}
-      areasServed={["Kennesaw, GA", "Shiloh Hills, Kennesaw, GA", "Arden Lake, Kennesaw, GA", "Glenlake, Kennesaw, GA"]}
+      areasServed={[
+        "Lake Latimer, Kennesaw, GA",
+        "Shiloh Hills, Kennesaw, GA",
+        "Arden Lake, Kennesaw, GA",
+        "Glenlake, Kennesaw, GA",
+        "Shallowford Road near Woodstock, GA",
+      ]}
       landmark="Noonday Park"
       city="Kennesaw"
       h1="Upholstery Near Noonday Park in Kennesaw, GA"
-      intro="V-Pro Vinyl and Leather Repair provides upholstery near Noonday Park in Kennesaw, GA. We serve homes and businesses around Hawkins Store Road and Bells Ferry Road, including Shiloh Hills, Arden Lake, and Glenlake, with furniture reupholstery, vinyl seating work, and leather repair."
+      intro="V-Pro Vinyl and Leather Repair provides furniture and vinyl upholstery near Noonday Park in Kennesaw, GA. We serve homes in Lake Latimer, Shiloh Hills, Arden Lake, and Glenlake, and homes and businesses along Hawkins Store Road and Shallowford Road near Woodstock."
       services={[
-        { name: "Upholstery Services", href: "/upholstery", description: "Furniture coverings, cushion replacement, and seating repairs." },
-        { name: "Commercial Upholstery", href: "/upholstery/commercial-upholstery", description: "Recover reception seating, restaurant furniture, and other business seating." },
-        { name: "Leather Furniture Restoration", href: "/leather-repair/leather-furniture-restoration", description: "Repair and restore suitable worn leather furniture." },
+        { name: "Custom Upholstery", href: "/upholstery", description: "Replace furniture coverings and restore cushion support." },
+        { name: "Commercial Upholstery", href: "/upholstery/commercial-upholstery", description: "Recover vinyl and fabric seating in businesses." },
+        { name: "Leather Furniture Restoration", href: "/leather-repair/leather-furniture-restoration", description: "Repair suitable scratches, tears, and worn finishes." },
       ]}
-      directionsDescription="Our shop is at 298 N Briar Ridge, Woodstock, GA 30189. The route below leaves Noonday Park by its access road to Shallowford Road. Arrange a shop visit before bringing furniture. We also travel to Kennesaw customers for suitable mobile work."
+      directionsDescription="For a scheduled shop visit, come to 298 N Briar Ridge, Woodstock, GA 30189. We also travel to customers in the Kennesaw area for suitable work."
       directions={[
-        "From Noonday Park, follow the park access road north to Shallowford Road Northeast and turn left.",
-        "Continue west on Shallowford Road as it becomes Shallowford Road Northwest, then turn right onto Bells Ferry Road Northwest.",
-        "Follow Bells Ferry Road north toward Woodstock, continuing past Highway 92.",
-        "Turn left onto Black Oak Trail, then left onto North Briar Ridge. Continue to 298 N Briar Ridge, Woodstock.",
+        "From the center of Noonday Park, follow the park access road north and turn left onto Shallowford Road Northeast.",
+        "Continue west as it becomes Shallowford Road Northwest, then turn right onto Bells Ferry Road Northwest.",
+        "Follow Bells Ferry Road north past Highway 92. Turn left onto Black Oak Trail.",
+        "Turn left onto North Briar Ridge and continue to 298 N Briar Ridge.",
       ]}
       directionsUrl={vproDrivingDirections("34.0628029,-84.5353246")}
       nearbyLocations={[
@@ -41,66 +47,60 @@ export default function NoondayCreekParkPage() {
         { name: "Woofstock Park", href: "/locations/woofstock-park" },
       ]}
       faqs={[
-        { question: "Do you serve Shiloh Hills, Arden Lake, and Glenlake?", answer: "Yes. We provide upholstery and furniture repair for these Kennesaw neighborhoods and the area around Noonday Park, Hawkins Store Road, and Bells Ferry Road. Our shop is in Woodstock, and mobile service is available for suitable work." },
-        { question: "Can you recover vinyl seating for a business?", answer: "Yes. We reupholster restaurant seating, reception chairs, and other commercial furniture, including suitable vinyl seating. We assess the existing covering and padding, then discuss materials and scheduling around your operation." },
-        { question: "Do you offer leather cleaning instead of reupholstery?", answer: "Yes. We clean and condition suitable leather furniture as well as repairing and restoring it. Cleaning does not replace missing material or repair torn upholstery, so we assess the leather before recommending cleaning, repair, or replacement covering." },
+        {
+          question: "Do you serve Lake Latimer and Shallowford Road?",
+          answer: "Yes. We serve Lake Latimer and other neighborhoods near Noonday Park, including customers along Shallowford Road near Woodstock. We can travel to you for suitable work or arrange a shop visit.",
+        },
+        {
+          question: "Can you replace soft or uneven recliner padding?",
+          answer: "Yes. We can assess the padding and seat support and recommend replacement foam where appropriate. We also check the frame and can discuss recliner repairs if the mechanism is involved.",
+        },
+        {
+          question: "Can you clean leather seating before I decide to recover it?",
+          answer: "Yes. We clean and condition suitable leather. If the finish is worn or the surface is torn, we can assess whether leather repair or a replacement covering makes sense.",
+        },
       ]}
-      ctaTitle="Request Upholstery Near Noonday Park"
-      ctaDescription="Call (770) 592-4689 or use our contact form for a free quote on home furniture, commercial seating, or leather restoration."
+      ctaTitle="Request an Upholstery Quote Near Noonday Park"
+      ctaDescription="Tell us what needs work. Call (770) 592-4689 or request a free quote online."
     >
-      <h2>Upholstery for North Kennesaw Homes and Businesses</h2>
+      <h2>Furniture Upholstery Around Lake Latimer and Shallowford Road</h2>
       <p>
-        We serve the neighborhoods around Noonday Park, whose published address is
-        489 Hawkins Store Road, Kennesaw. For homes in Arden Lake and businesses
-        along the Bells Ferry corridor, our <Link href="/upholstery">upholstery
-        services</Link> cover new coverings, cushion work, and related furniture
-        repairs. We explain whether the item needs shop work or is suitable for
-        mobile service before scheduling.
+        We recover sofas, chairs, recliners, and ottomans for customers around
+        Noonday Park at 489 Hawkins Store Road. Our{" "}
+        <Link href="/upholstery">furniture upholstery work</Link> can include new
+        foam when the surface looks fine but the seat no longer feels even or
+        supportive.
       </p>
 
-      <h2>Recover Furniture and Commercial Seating</h2>
-      <h3>Replace Worn Home Upholstery</h3>
+      <h2>Recliner Cushions and Vinyl Business Seating</h2>
+      <h3>Restore Support in a Favorite Seat</h3>
       <p>
-        We reupholster sofas, accent chairs, ottomans, and <Link href="/upholstery/dining-chair-upholstery">dining
-        chair seats</Link>. New foam can be included when cushions have lost
-        support. If the frame is loose, we also offer <Link href="/furniture-repair/furniture-regluing">furniture
-        regluing</Link>. We look at the whole item so the work addresses its comfort
-        and structure as well as its appearance.
+        A sagging cushion can need new foam, work on the support beneath it, or
+        both. We inspect the seat before making a recommendation. We offer{" "}
+        <Link href="/furniture-repair/recliner-repair">recliner repairs</Link>,{" "}
+        <Link href="/furniture-repair/furniture-regluing">frame regluing</Link>,
+        and new coverings, including{" "}
+        <Link href="/upholstery/dining-chair-upholstery">upholstery for dining chairs</Link>.
       </p>
-      <h3>Recover Reception Chairs and Business Seating</h3>
+      <h3>Recover Vinyl Reception Chairs and Benches</h3>
       <p>
-        Our <Link href="/upholstery/commercial-upholstery">commercial upholstery service</Link>
-        {" "}includes reception furniture, restaurant seats, and other business seating.
-        We replace suitable fabric or vinyl coverings and worn padding. We discuss
-        the number of items, material requirements, and whether work can be staged
-        around your opening hours. We also provide <Link href="/leather-repair/commercial-leather-furniture-repair">commercial
-        leather furniture repair</Link> when the covering can be kept.
-      </p>
-      <h3>Clean or Restore Leather You Want to Keep</h3>
-      <p>
-        If leather is dirty but intact, <Link href="/leather-repair/leather-cleaning">professional
-        leather cleaning</Link> may be the service you need. For suitable <Link href="/leather-repair/leather-scratch-repair">scratches</Link>,
-        tears, fading, or finish wear, we also provide <Link href="/leather-repair/leather-furniture-restoration">leather
-        furniture restoration</Link>. We assess the material first because cleaning,
-        surface repair, and complete reupholstery solve different problems. See our
-        <Link href="/leather-repair"> leather repair services</Link> for other options.
+        We provide{" "}
+        <Link href="/upholstery/commercial-upholstery">commercial seating reupholstery</Link>{" "}
+        for businesses near Shallowford and Bells Ferry roads. If vinyl has
+        cracked at the corners or seams, we can replace the cover and check the
+        cushion underneath. For leather waiting-room seating, we also offer{" "}
+        <Link href="/leather-repair/commercial-leather-furniture-repair">commercial leather furniture repair</Link>.
       </p>
 
-      <h2>Choose Seating Materials You Can Maintain</h2>
+      <h2>Clean, Repair, or Replace the Covering</h2>
       <p>
-        We help you compare the appearance and care requirements of fabric,
-        leather, and vinyl. For business seating, we take routine cleaning and
-        frequency of use into account. For home furniture, we discuss texture,
-        comfort, and the finish you want. A covering should suit the furniture
-        and its use; no single material is the right choice for every room or
-        type of seat.
-      </p>
-      <p>
-        Request a quote by phone or through our contact form. Tell us what needs
-        work and include photos if available. We review the furniture, explain
-        material and repair options, and agree on scheduling before the job
-        begins. Visit our <Link href="/locations">locations hub</Link> for other
-        communities served from Woodstock.
+        If the leather is intact and needs care, start with{" "}
+        <Link href="/leather-repair/leather-cleaning">leather cleaning</Link>.
+        We offer <Link href="/leather-repair/leather-scratch-repair">leather scratch repair</Link>{" "}
+        and <Link href="/leather-repair/leather-furniture-restoration">furniture restoration</Link>{" "}
+        for suitable finish wear or damage. Browse our{" "}
+        <Link href="/leather-repair">other leather repair services</Link>{" "}
+        or check <Link href="/locations">coverage in nearby communities</Link>.
       </p>
     </UpholsteryLocationPage>
   );

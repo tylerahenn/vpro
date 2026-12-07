@@ -39,6 +39,8 @@ const staticRoutes: Array<{
   { path: "/locations/dupree-park", changeFrequency: "monthly", priority: 0.7 },
   { path: "/locations/little-river-falls", changeFrequency: "monthly", priority: 0.7 },
   { path: "/locations/chestnut-hill", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/locations/bridgemill", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/locations/sutallee", changeFrequency: "monthly", priority: 0.7 },
   { path: "/locations/baker-elementary-school", changeFrequency: "monthly", priority: 0.7 },
   { path: "/locations/holly-springs-town-center", changeFrequency: "monthly", priority: 0.7 },
   { path: "/locations/kennesaw-mountain", changeFrequency: "monthly", priority: 0.7 },
